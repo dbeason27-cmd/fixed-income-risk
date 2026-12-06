@@ -1,0 +1,14 @@
+test_coverage (test_risk_model.RiskTests.test_coverage) ... ok
+test_duration_and_convexity (test_risk_model.RiskTests.test_duration_and_convexity) ... ok
+test_empirical_tail (test_risk_model.RiskTests.test_empirical_tail) ... ok
+test_flat_curve (test_risk_model.RiskTests.test_flat_curve) ... ok
+test_key_rate_sum (test_risk_model.RiskTests.test_key_rate_sum) ... ok
+test_no_lookahead (test_risk_model.RiskTests.test_no_lookahead) ... ok
+test_par_repricing (test_risk_model.RiskTests.test_par_repricing) ... ok
+test_pca (test_risk_model.RiskTests.test_pca) ... ok
+test_stress_reconciliation (test_risk_model.RiskTests.test_stress_reconciliation) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 0.106s
+
+OK
